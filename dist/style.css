@@ -185,3 +185,59 @@
  body[data-live-draft="true"] #upgrade-dialog.upgrade-modal[open]{top:52px;height:min(52dvh,205px);padding:7px 9px 6px}
  body[data-live-draft="true"] #upgrade-dialog .upgrade-card{min-height:43px;padding:5px 7px}
 }
+/* Keep the primary menu actions in view on shorter desktop displays. */
+@media (orientation: landscape) and (min-width: 901px) and (min-height: 651px) and (max-height: 950px) {
+  #menu .site-header {
+    height: clamp(62px, 9vh, 76px);
+  }
+
+  #menu .hero {
+    align-items: start;
+    padding-block: 12px 16px;
+  }
+
+  #menu .hero-copy h1 {
+    font-size: clamp(48px, 6vw, 74px);
+    margin-block: 14px 8px;
+  }
+
+  #menu .hero-copy h1 span {
+    display: inline;
+    padding-left: 0;
+  }
+
+  #menu .hero-copy .lead {
+    margin-block: 12px 10px;
+    line-height: 1.6;
+  }
+
+  #menu .mode-select {
+    margin-block: 13px 11px;
+  }
+
+  #menu .mode-select button {
+    padding-block: 8px;
+  }
+
+  #menu #starter-options button {
+    padding-block: 7px;
+    gap: 4px;
+  }
+
+  #menu .difficulty-desc {
+    margin-bottom: 12px;
+  }
+
+  #menu .start-button {
+    padding-block: 12px;
+  }
+
+  #menu .hero-art {
+    margin-top: 12px;
+  }
+
+  #menu .hero-art > canvas {
+    max-height: 58dvh;
+    object-fit: contain;
+  }
+}
