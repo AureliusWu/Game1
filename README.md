@@ -4,11 +4,11 @@
 
 一款原创俯视角无尽肉鸽。你是猫头鹰信使 **烛羽**：清开敌潮、拾光升级、搭配武器进化与奇物，每五层迎战首领，再选择更深一层的路线。原有三章送信冒险作为剧情模式完整保留。
 
-**[在线试玩](https://aureliuswu.github.io/Game1/)** · [游戏设计](docs/DESIGN.md) · [验证记录](docs/releases/v1.7.0-verification.json) · [部署说明](docs/DEPLOYMENT.md)
+**[在线试玩](https://aureliuswu.github.io/Messenger/)** · [游戏设计](docs/DESIGN.md) · [验证记录](docs/releases/v1.7.0-verification.json) · [部署说明](docs/DEPLOYMENT.md)
 
 当前源码版本：**v1.13.2「安心续行」** · [修复说明](docs/releases/v1.13.2.md) · **v1.13.1「战斗补给修复」** · [修复说明](docs/releases/v1.13.1.md) · **v1.13.0「动态夜行」** · [动作更新说明](docs/releases/v1.13.0.md) · **v1.12.0「长夜入画」** · [全美术检阅与实装](docs/art/v1.12-review.md) · [发布说明](docs/releases/v1.12.0.md) · [上轮玩法与美术升级](docs/releases/v1.11.0.md) · [打击反馈升级](docs/releases/v1.10.0.md) · [实机卡死修复](docs/releases/v1.9.4.md) · [存档修复说明](docs/releases/v1.9.3.md) · [v1.9 玩法说明](docs/releases/v1.9.0.md) · [无尽规则](docs/ENDLESS.md) · [144 次无尽策略实验](docs/balance/v1.5.0-endless-summary.json)。
 
-网页通过 GitHub Pages 自动发布；Android APK、Windows x64 免安装 EXE 与完整网页 ZIP 从 [GitHub Releases](https://github.com/AureliusWu/Game1/releases) 下载。构建说明见 [Android](docs/ANDROID.md) 与 [Windows](docs/WINDOWS.md)。仓库里的静态游戏可以独立托管，不依赖 ChatGPT、任何 API 或在线服务。
+网页通过 GitHub Pages 自动发布；Android APK、Windows x64 免安装 EXE 与完整网页 ZIP 从 [GitHub Releases](https://github.com/AureliusWu/Messenger/releases) 下载。构建说明见 [Android](docs/ANDROID.md) 与 [Windows](docs/WINDOWS.md)。仓库里的静态游戏可以独立托管，不依赖 ChatGPT、任何 API 或在线服务。
 
 v1.5.1 修订：选卡时收起成就浮层，保留上方角色；选卡按钮固定在卡牌下方，小屏无需滚动面板才能操作。
 
