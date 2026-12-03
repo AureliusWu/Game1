@@ -1,6 +1,6 @@
 # 部署与维护
 
-GitHub Pages 为主要网页地址：https://aureliuswu.github.io/Game1/ 。仓库 Settings → Pages → Source 使用 GitHub Actions；工作流部署后逐项检查公开资源，验证结果保存在 Actions 的 Pages-live-verification 产物。
+GitHub Pages 为主要网页地址：https://aureliuswu.github.io/Messenger/ 。仓库 Settings → Pages → Source 使用 GitHub Actions；工作流部署后逐项检查公开资源，验证结果保存在 Actions 的 Pages-live-verification 产物。
 
 原公开预览 https://ember-courier-game1.dazzlingmodel.chatgpt.site/ 的身份仍保存在 `.openai/hosting.json`，保留原 project_id 和公开范围。GitHub 工作流不自动更新该预览。不同域名的网页存档相互独立，当前没有跨来源迁移/同步。
 
