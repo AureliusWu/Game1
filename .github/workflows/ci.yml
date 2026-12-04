@@ -2,9 +2,9 @@ name: Game CI and releases
 on:
   push:
     branches: [main]
-    paths: ['dist/**', 'android/**', 'windows/**', 'tests/**', 'scripts/**', 'package.json', '.gitattributes', '.github/workflows/**']
+    paths: ['dist/**', 'android/**', 'windows/**', 'tests/**', 'scripts/**', 'package.json', 'package-lock.json', '.gitattributes', '.github/workflows/**']
   pull_request:
-    paths: ['dist/**', 'android/**', 'windows/**', 'tests/**', 'scripts/**', 'package.json', '.gitattributes', '.github/workflows/**']
+    paths: ['dist/**', 'android/**', 'windows/**', 'tests/**', 'scripts/**', 'package.json', 'package-lock.json', '.gitattributes', '.github/workflows/**']
   workflow_dispatch:
     inputs:
       target:
@@ -40,6 +40,8 @@ jobs:
       - uses: actions/setup-node@v7.1.0
         with:
           node-version: '22'
+      - name: Verify the root npm lockfile
+        run: npm ci --ignore-scripts
       - name: Select affected platforms and protect published versions
         id: plan
         run: node scripts/ci-plan.mjs

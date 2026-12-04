@@ -30,7 +30,7 @@
 
 - v1.7 explicitly requires landscape: Android sensorLandscape, PWA landscape, browser portrait modal freezes simulation and draft visible time without changing manual pause/hold. Test both native landscape directions, never force portrait inside Android acceptance. Browser/desktop portrait fallback must remain dismiss-proof.
 - ci.yml is the only event entry point. Reuse the canonical web artifact in Android/Windows/Pages, run common checks once, select affected native jobs, and publish new versions only after all platform checks. Never restore duplicate event-triggered release/visual workflows. PRs must not sign or publish.
-- Windows build dependencies live only in windows/ with a committed lockfile. Runtime remains dependency-free. Keep Electron renderer sandboxed, native navigation restricted, data path stable, and test the actual portable EXE. Compare embedded ASAR resources with canonical web hashes.
+- Keep the root npm manifest and lockfile in sync for tooling; the Web runtime remains dependency-free. Windows build dependencies and their lockfile live in `windows/`. Keep Electron renderer sandboxed, native navigation restricted, data path stable, and test the actual portable EXE. Compare embedded ASAR resources with canonical web hashes.
 
 - v1.8 fresh endless runs opt into `endless.draftSerial`: live simulation during non-modal skill picks, stable offer IDs even when XP increases pending, 4s pick / 6s route timer. Holding pauses simulation and timer. Old runs without serial keep frozen 8s/12s drafts. Seven connected geometry/visual arena variants, new enemy archetypes and five oath choices are deterministic and must remain save-valid. Mobile HUD and live pick must not conceal movement and skill controls.
 
