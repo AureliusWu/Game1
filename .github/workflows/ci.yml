@@ -76,7 +76,7 @@ jobs:
     with:
       sign_release: ${{ github.ref == 'refs/heads/main' && needs.quality.outputs.sign_android == 'true' }}
     secrets:
-      EMBER_ANDROID_SIGNING_JSON: ${{ secrets.EMBER_ANDROID_SIGNING_JSON }}
+      EMBER_ANDROID_SIGNING_JSON: ${{ github.ref == 'refs/heads/main' && needs.quality.outputs.sign_android == 'true' && secrets.EMBER_ANDROID_SIGNING_JSON || '' }}
   windows:
     needs: quality
     if: needs.quality.outputs.windows == 'true'
