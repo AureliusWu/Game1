@@ -110,7 +110,7 @@ Android 锁定左右横屏；网页竖屏时暂停并提示横置。新增 Windo
 
 ## 本地运行
 
-需要 Node.js 22+。没有依赖安装步骤。
+需要 Node.js 22+。Web 游戏没有第三方 npm 依赖，可以直接运行。根目录 `package-lock.json` 对应开发脚本，Windows 封装的依赖和锁文件位于 `windows/`。
 
 ```bash
 npm run dev
@@ -150,8 +150,8 @@ tests/                  单元、模拟与真实规则通关测试
 docs/                   设计、部署与验证记录
 ```
 
-GitHub Actions 在每次 main 推送和 PR 时执行测试、检查资源完整性，并生成可下载的完整 Web 版。另附可手动启用的 GitHub Pages 镜像工作流。
+[游戏 CI](.github/workflows/ci.yml) 在 main 推送或 PR 触及代码和构建配置时执行测试、检查资源完整性，并打包完整 Web 版。Android、Windows 和 Pages 复用这份 Web 产物，由同一工作流决定何时运行。
 
 ## 版本与授权
 
-v1.13.2 · 2026-11-14。代码、角色、剧情、原创生成美术、程序绘制画面与合成音频均在本项目中创作，无外部素材或商业 SDK。Android 容器使用 AndroidX WebKit（Apache 2.0）。MIT License。没有广告、内购、埋点或账号系统；进度保存在设备浏览器中，清理站点数据会清除记录。
+当前源码版本见 [v1.13.3 版本记录](docs/releases/v1.13.3.md)，公开包见 [GitHub Releases](https://github.com/AureliusWu/Messenger/releases)。代码、角色、剧情、原创生成美术、程序绘制画面与合成音频均在本项目中创作，无外部素材或商业 SDK。Android 容器使用 AndroidX WebKit（Apache 2.0）。授权见 [MIT License](LICENSE)。没有广告、内购、埋点或账号系统；进度保存在设备浏览器中，清理站点数据会清除记录。
